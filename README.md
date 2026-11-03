@@ -14,6 +14,7 @@ Run from the repository root with `PYTHONPATH=code`. All scripts except `us_nati
 | `us_jhk_alpha_beta.py` | α, β, Brier by forecaster, cycle and office | S1, S2 | — |
 | `us_null_correlated.py` | correlated-error calibration null; writes `us_null_rho.csv` | S3 | 45 |
 | `us_null_loco.py` | leave-one-cycle-out version | S3 | 46 |
+| `us_null_sensitivity.py` | sensitivity of the null: ρ ×0.5 / ×1.5, regional shock, t-copula; also 2026 expected distributions (arguments: JHK file, final Split Ticket House and Senate files) | S12 | 61 |
 | `us_figure_beta_alpha_plane.py` | Figure 1, the (β, α) plane (run `us_null_correlated.py` first) | main text | 47 |
 | `us_robustness.py` | rating-conversion sensitivity and cycle-level jackknife | S4, S6 | — |
 | `us_ranking_persistence.py` | persistence of forecaster rankings between cycles | S5 | 48 |
